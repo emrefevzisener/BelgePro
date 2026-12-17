@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">BelgePro</string>
+
+    <!-- Navigation -->
+    <string name="nav_convert">Dönüştür</string>
+    <string name="nav_merge">Birleştir</string>
+    <string name="nav_split">Ayır</string>
+    <string name="nav_files">Dosyalarım</string>
+
+    <!-- Hero & Headers -->
+    <string name="hero_title">Tüm Formatlar, Tek Stüdyo</string>
+    <string name="hero_subtitle">Office, PDF ve görselleri metin, yazı tipi ve görselleriyle birebir düzenlenebilir dönüştürün.</string>
+    <string name="badge_offline_engine">OCR + Görsel Koruma</string>
+    <string name="badge_editable_office">Office\'te Tam Düzenlenebilir</string>
+    <string name="fidelity_reassurance_banner">Kaynak metin, yazı tipi, tablo ve görseller birebir korunur; Word, Excel ve PowerPoint\'te doğrudan düzenlenebilir.</string>
+
+    <!-- User-friendly 3-Step Flow -->
+    <string name="section_quick_actions">Hızlı Başlat</string>
+    <string name="step_1_title">1. Dosyanızı Seçin</string>
+    <string name="step_1_subtitle">Word, Excel, PowerPoint, PDF, görsel veya taranmış belge</string>
+    <string name="step_2_title">2. Hedef Formatı Seçin</string>
+    <string name="step_2_subtitle">Seçtiğiniz dosya doğrudan bu formata dönüştürülür</string>
+    <string name="step_3_title">3. Ayarlar ve Dönüştür</string>
+    <string name="advanced_options_toggle">Gelişmiş Seçenekler</string>
+
+    <!-- Pickers -->
+    <string name="action_pick_any_doc">Belge / PDF Seç</string>
+    <string name="action_pick_images">Görsel / Tarama Seç</string>
+    <string name="action_pick_pdf">PDF Dosyası Seç</string>
+    <string name="action_add_pdfs">PDF Ekle</string>
+    <string name="action_convert_now">Hemen Dönüştür</string>
+    <string name="action_merge_now">PDF\'leri Birleştir</string>
+    <string name="action_split_now">PDF\'yi Ayır</string>
+    <string name="action_open">Aç</string>
+    <string name="action_save_as">Cihaza Kaydet</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_clear">Temizle</string>
+    <string name="action_dismiss">Kapat</string>
+
+    <!-- Target Formats -->
+    <string name="fmt_pdf_title">PDF</string>
+    <string name="fmt_pdf_desc">Evrensel belge</string>
+    <string name="fmt_docx_title">Word</string>
+    <string name="fmt_docx_desc">Düzenlenebilir .docx</string>
+    <string name="fmt_xlsx_title">Excel</string>
+    <string name="fmt_xlsx_desc">Düzenlenebilir .xlsx</string>
+    <string name="fmt_pptx_title">PowerPoint</string>
+    <string name="fmt_pptx_desc">Düzenlenebilir .pptx</string>
+    <string name="fmt_jpg_title">JPG / JPEG</string>
+    <string name="fmt_jpg_desc">Sıkıştırılmış görsel</string>
+    <string name="fmt_png_title">PNG</string>
+    <string name="fmt_png_desc">Kayıpsız net görsel</string>
+    <string name="fmt_webp_title">WebP</string>
+    <string name="fmt_webp_desc">Hafif modern görsel</string>
+    <string name="fmt_txt_title">Metin</string>
+    <string name="fmt_txt_desc">Saf metin (.txt)</string>
+    <string name="fmt_csv_title">CSV Tablo</string>
+    <string name="fmt_csv_desc">Tablo verisi (.csv)</string>
+
+    <!-- Options -->
+    <string name="option_page_size">Sayfa Boyutu</string>
+    <string name="option_image_quality">Görsel Çözünürlüğü</string>
+    <string name="option_jpg_ext">JPG Uzantısı</string>
+    <string name="option_ocr_title">Taranmış Belge / OCR Okuma</string>
+    <string name="option_ocr_hint">Taranmış PDF ve görsellerdeki metni yazım biçimiyle otomatik çıkarır</string>
+    <string name="option_preserve_visual">Tam Sayfa Referans Önizlemesi Ekle</string>
+    <string name="option_preserve_visual_hint">Kaynak görseller otomatik aktarılır; dilerseniz tam sayfa görünümünü de ekler</string>
+    <string name="option_output_name">Çıktı Dosya Adı</string>
+
+    <!-- Merge Screen -->
+    <string name="merge_title">PDF Birleştirme</string>
+    <string name="merge_subtitle">Birden fazla PDF dosyasını istediğiniz sırada tek bir belgede birleştirin.</string>
+    <string name="merge_empty_title">Birleştirilecek PDF Ekleyin</string>
+    <string name="merge_empty_hint">En az 2 PDF seçip ok tuşlarıyla sırasını kolayca düzenleyin.</string>
+    <string name="merge_min_two">Birleştirmek için en az 2 PDF dosyası ekleyin.</string>
+
+    <!-- Split Screen -->
+    <string name="split_title">PDF Ayırma</string>
+    <string name="split_subtitle">Sayfalara dokunarak seçin, aralık girin veya her sayfayı ayrı PDF yapın.</string>
+    <string name="split_empty_title">Ayırmak İstediğiniz PDF\'yi Seçin</string>
+    <string name="split_empty_hint">Sayfa önizlemelerini görüp tek dokunuşla seçebilirsiniz.</string>
+    <string name="split_mode_selected">Seçili Sayfalar</string>
+    <string name="split_mode_range">Sayfa Aralığı</string>
+    <string name="split_mode_every_page">Her Sayfa Ayrı</string>
+    <string name="split_mode_fixed">Eşit Parçalara Böl</string>
+    <string name="split_range_label">Örnek: 1-3, 5, 7-9</string>
+    <string name="split_chunk_label">Her parçadaki sayfa sayısı</string>
+    <string name="split_select_all">Tümünü Seç</string>
+    <string name="split_deselect_all">Seçimi Kaldır</string>
+
+    <!-- Files Screen -->
+    <string name="files_title">Dönüştürülen Dosyalar</string>
+    <string name="files_subtitle">Tüm dosyalar Word, Excel, PowerPoint ve PDF okuyucularla tam uyumludur.</string>
+    <string name="files_empty_title">Henüz dönüştürülen dosya yok</string>
+    <string name="files_empty_hint">Dönüştür, Birleştir veya Ayır sekmelerinden ilk belgenizi oluşturun.</string>
+    <string name="filter_all">Tümü</string>
+
+    <!-- Status & Errors -->
+    <string name="status_success">İşlem Tamamlandı</string>
+    <string name="status_saved_device">Dosya cihaza kaydedildi</string>
+    <string name="action_share_whatsapp">WhatsApp</string>
+    <string name="action_share_email">E-posta</string>
+    <string name="cd_share_whatsapp">WhatsApp sohbetinde dosya olarak paylaş</string>
+    <string name="cd_share_email">E-posta eki olarak gönder</string>
+    <string name="share_email_chooser_title">E-posta Uygulaması Seç</string>
+    <string name="share_email_body_template">BelgePro ile dönüştürülen %1$s dosyası ektedir.</string>
+    <string name="share_whatsapp_not_installed">WhatsApp bulunamadı; paylaşım menüsü açıldı.</string>
+    <string name="share_whatsapp_fallback">WhatsApp açılamadı; diğer paylaşım uygulamaları açıldı.</string>
+    <string name="share_email_fallback">E-posta uygulaması açılamadı; paylaşım menüsü açıldı.</string>
+    <string name="share_email_no_client_hint">E-posta göndermek için uygun uygulamayı seçin.</string>
+    <string name="share_error_generic">Paylaşım uygulaması açılamadı.</string>
+    <string name="error_no_app_to_open">Bu dosya türünü açacak uygulama bulunamadı. Paylaş veya Cihaza Kaydet seçeneğini kullanabilirsiniz.</string>
+    <string name="cd_move_up">Yukarı taşı</string>
+    <string name="cd_move_down">Aşağı taşı</string>
+    <string name="cd_remove_item">Listeden çıkar</string>
+    <string name="cd_hero_art">Belge dönüştürme illüstrasyonu</string>
+</resources>

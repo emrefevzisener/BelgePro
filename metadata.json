@@ -1,0 +1,6 @@
+{
+  "name": "BelgePro",
+  "description": "Office, görsel ve PDF dosyalarını çift yönlü dönüştüren, PDF birleştirme ve ayırma özellikli belge dönüştürücü.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
